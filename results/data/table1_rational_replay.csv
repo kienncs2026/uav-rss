@@ -1,0 +1,8 @@
+row,partition,cells,endpoint_checks,guaranteed_floor
+R1,original,87,174,0.010061190097
+R2,original,43,86,0.010473134666
+R3,original,111,222,0.005149003424
+R4,refined,253,506,0.005043309773
+R5,original,207,414,0.005031586108
+R6,refined,344,688,0.005037705545
+biexp,original,87,174,0.010505065314

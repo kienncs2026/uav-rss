@@ -1,0 +1,3 @@
+python -B -u -m experiments.identifiability.irregular
+Nonuniform cases 360 maximum relative error 9.807703482689334e-07
+Exit 0. Elapsed 1.51 s.

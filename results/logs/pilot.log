@@ -1,0 +1,6 @@
+python -B -u -m experiments.radial_design.pilot
+single24 6.191727489787879
+single28 6.1147122686138005
+double24 4.50657168370506
+Local SPEB [np.float64(20.2265464246298), np.float64(11.387109634114067)]
+Exit 0. Elapsed 3.79 s.

@@ -1,0 +1,77 @@
+section,quantity,rerun,criterion,status
+IV-C,finite_budget gain (%),13.406939673976039,> 13.4,PASS
+IV-C,decagons gain (%),5.795442345271255,> 5.79,PASS
+IV-C,unlimited_single gain (%),8.440305724078188,> 8.4,PASS
+S-I,Prop.5 gain at rho=0,0.1300784895907408,> 0.13007,PASS
+S-I,Prop.5 gain at rho=1/2,0.06681126796053626,> 0.06681,PASS
+S-VII,exponential kappa=1/2 fit error (%),0.12136777440589054,0.1214,PASS
+S-VII,exponential kappa=1/2 small h error,2.5718861245673386e-07,2.6e-07,PASS
+S-VII,AERIQ at H=8 m fit error (%),0.08640144978036703,0.0864,PASS
+S-VII,AERIQ at H=8 m small h error,1.7984625638875735e-07,1.8e-07,PASS
+IV-C,minimum mixture gain,0.010476092758491028,> 0.01,PASS
+IV-C,R1 minimum gain,0.010034154362132916,> 0.01,PASS
+IV-C,R2 minimum gain,0.010414033299268044,> 0.01,PASS
+IV-C,R3 minimum gain,0.0051339707867723875,> 0.005,PASS
+IV-C,R4 minimum gain,0.005005867305357531,> 0.005,PASS
+IV-C,R5 minimum gain,0.005013377459184376,> 0.005,PASS
+IV-C,R6 minimum gain,0.005004119079160742,> 0.005,PASS
+IV-A,Exponential sampled KKT maximum,4.335277534810727,above 1,PASS
+IV-A,Gaussian sampled KKT maximum,0.9999989882699251,at most 1,PASS
+IV-C,minimum kappa,0.29893855088619325,> 0.2989,PASS
+IV-C,maximum kappa,6.101454801511128,< 6.1015,PASS
+IV-C,upper vertical separation (m),46.649383312531526,46.6,PASS
+S-VII,AFAR 3 fitted rho,0.1697811425579656,0.16978,PASS
+IV-C,outside Prop.5 at median,56.0,56,PASS
+S-VII,feasible at median,0.0,0,PASS
+IV-E,24-site settling limit (s),1.5565999119087126,1.5566,PASS
+IV-D,constant added 24-site minimum energy (J),15269.67361806651,> 14200,PASS
+IV-D,constant overlapped 24-site minimum energy (J),14272.0410546563,> 14200,PASS
+IV-D,rotary added 24-site minimum energy (J),15287.555236768567,> 14200,PASS
+IV-D,rotary overlapped 24-site minimum energy (J),14507.846502413751,> 14200,PASS
+V-D,local SPEB reduction (%),43.70215559761591,43.7,PASS
+V-D,single local SPEB,20.2265464246298,20.23,PASS
+V-D,fixed dual local SPEB,11.387109634114067,11.39,PASS
+V-D,local 28-site pilot RMSE,6.1147122686138005,6.115,PASS
+V-A,local28 ambiguity bound,3.560608652098804,3.56,PASS
+V-A,selected ambiguity bound,0.7549175511844621,0.755,PASS
+V-C,root bound at 0.25 m,307.1756112120462,307.18,PASS
+V-C,pole coefficient,76.76798196196572,76.768,PASS
+S-II,pole error,1.382087999601822e-07,< 2e-07,PASS
+S-II,irregular grid error,9.807703482689334e-07,< 1e-06,PASS
+S-II,unknown exponent grid difference,0.0004996970278683399,< 0.001,PASS
+V-C,absolute change across 18 cases,0.010460534157608947,< 0.011,PASS
+S-II,Table IV grid difference,0.003412174061161899,< 0.004,PASS
+S-II,Table V grid difference,0.0008981891540171816,< 0.001,PASS
+S-II,maximum endpoint shift 3000 vs 10000,0.003807333441687266,< 0.004,PASS
+S-II,"critical value fixed (8, 16) m",2.5080722441327987,2.508,PASS
+S-II,critical value selected,2.4896105729490197,2.490,PASS
+S-II,16-contrast critical value,2.861320811641471,2.861,PASS
+S-II,nested single at sigma 8,-1.3930200313184171,-1.393,PASS
+V-E,SPEB single sigma 8,5.865631493515469,5.866,PASS
+V-E,BCRB single sigma 8,4.522741805167427,4.523,PASS
+V-E,RMSE single sigma 8,4.358876563595817,4.359,PASS
+S-II,minimum seed delta 1-0,-1.4936569169316574,-1.494,PASS
+S-II,maximum seed delta 1-0,-1.270439672991384,-1.270,PASS
+S-II,minimum seed delta 4-1,-0.04854396975075215,-0.049,PASS
+S-II,maximum seed delta 4-1,0.016386256945860822,0.016,PASS
+S-III,integrated and oracle grid differences,0.001475755499970255,< 0.002,PASS
+S-IV,energy grid difference,0.0003370933221291672,< 0.0004,PASS
+S-IV,42-contrast critical value,3.117329694786551,3.1173,PASS
+S-IV,2 m Equal,000----,000----,PASS
+S-IV,2 m At most,000----,000----,PASS
+S-IV,4 m Equal,+000---,+000---,PASS
+S-IV,4 m At most,+000---,+000---,PASS
+S-IV,8 m Equal,+++++00,+++++00,PASS
+S-IV,8 m At most,+++++00,+++++00,PASS
+S-IV,"2 m, 20 packets Equal",-0.19393477991642216,-0.194,PASS
+S-IV,"2 m, 20 packets At most",-0.04817710509189377,-0.048,PASS
+S-IV,"4 m, 20 packets Equal",-0.2957058673099433,-0.296,PASS
+S-IV,"4 m, 20 packets At most",-0.13308093934422205,-0.133,PASS
+S-IV,"8 m, 20 packets Equal",0.05580603956726993,0.056,PASS
+S-IV,"8 m, 20 packets At most",0.05580603956726993,0.056,PASS
+S-V,ell 12 split vs same diff,0.03884533778867194,0.039,PASS
+S-V,ell 12 split vs same lo,-0.020426328547302353,-0.020,PASS
+S-V,ell 12 split vs same hi,0.09462791446094901,0.095,PASS
+S-V,ell 30 split vs same diff,0.005799582970299255,0.006,PASS
+S-V,ell 30 split vs same lo,-0.04306191369397361,-0.043,PASS
+S-V,ell 30 split vs same hi,0.05377058286846332,0.054,PASS

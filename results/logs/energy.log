@@ -1,0 +1,66 @@
+python -B -u -m experiments.energy_tradeoff.energy
+trained 2 12000
+trained 2 12400
+trained 2 12800
+trained 2 13200
+trained 2 13600
+trained 2 14000
+trained 2 14200
+tested 2 12000 [np.float64(2.256), np.float64(2.25), np.float64(2.308), np.float64(2.256)]
+tested 2 12400 [np.float64(2.266), np.float64(2.265), np.float64(2.275), np.float64(2.242)]
+tested 2 12800 [np.float64(2.286), np.float64(2.294), np.float64(2.23), np.float64(2.226)]
+tested 2 13200 [np.float64(2.298), np.float64(2.297), np.float64(2.21), np.float64(2.19)]
+tested 2 13600 [np.float64(2.348), np.float64(2.346), np.float64(2.203), np.float64(2.187)]
+tested 2 14000 [np.float64(2.367), np.float64(2.366), np.float64(2.194), np.float64(2.192)]
+tested 2 14200 [np.float64(2.394), np.float64(2.37), np.float64(2.176), np.float64(2.184)]
+trained 4 12000
+trained 4 12400
+trained 4 12800
+trained 4 13200
+trained 4 13600
+trained 4 14000
+trained 4 14200
+tested 4 12000 [np.float64(3.416), np.float64(3.366), np.float64(3.609), np.float64(3.422)]
+tested 4 12400 [np.float64(3.393), np.float64(3.393), np.float64(3.513), np.float64(3.426)]
+tested 4 12800 [np.float64(3.407), np.float64(3.409), np.float64(3.373), np.float64(3.376)]
+tested 4 13200 [np.float64(3.436), np.float64(3.42), np.float64(3.301), np.float64(3.312)]
+tested 4 13600 [np.float64(3.506), np.float64(3.453), np.float64(3.262), np.float64(3.265)]
+tested 4 14000 [np.float64(3.571), np.float64(3.54), np.float64(3.214), np.float64(3.163)]
+tested 4 14200 [np.float64(3.61), np.float64(3.589), np.float64(3.212), np.float64(3.177)]
+trained 8 12000
+trained 8 12400
+trained 8 12800
+trained 8 13200
+trained 8 13600
+trained 8 14000
+trained 8 14200
+tested 8 12000 [np.float64(6.018), np.float64(5.95), np.float64(6.224), np.float64(5.989)]
+tested 8 12400 [np.float64(5.498), np.float64(5.265), np.float64(5.611), np.float64(5.498)]
+tested 8 12800 [np.float64(5.197), np.float64(4.843), np.float64(5.413), np.float64(5.197)]
+tested 8 13200 [np.float64(4.86), np.float64(4.589), np.float64(5.027), np.float64(5.039)]
+tested 8 13600 [np.float64(4.77), np.float64(4.538), np.float64(4.809), np.float64(4.749)]
+tested 8 14000 [np.float64(4.675), np.float64(4.451), np.float64(4.578), np.float64(4.623)]
+tested 8 14200 [np.float64(4.676), np.float64(4.433), np.float64(4.479), np.float64(4.463)]
+2 12000 0.05756 0.00158 0.11353
+2 12400 0.00917 -0.05504 0.07338
+2 12800 -0.06356 -0.13261 0.00548
+2 13200 -0.08697 -0.15706 -0.01687
+2 13600 -0.14288 -0.21354 -0.07222
+2 14000 -0.1715 -0.2432 -0.09979
+2 14200 -0.19407 -0.26443 -0.12372
+4 12000 0.24308 0.14032 0.34584
+4 12400 0.11921 0.00057 0.23785
+4 12800 -0.03523 -0.16497 0.09451
+4 13200 -0.11894 -0.25416 0.01629
+4 13600 -0.19068 -0.3252 -0.05617
+4 14000 -0.32548 -0.46508 -0.18588
+4 14200 -0.37746 -0.52155 -0.23336
+8 12000 0.27356 0.10067 0.44645
+8 12400 0.34639 0.15919 0.53358
+8 12800 0.5692 0.35364 0.78476
+8 13200 0.43787 0.25413 0.62162
+8 13600 0.27047 0.05911 0.48184
+8 14000 0.12779 -0.09431 0.34989
+8 14200 0.04614 -0.16465 0.25693
+max grid diff 0.0003370933221291672 critical 3.0125300159046913
+Exit 0. Elapsed 261.37 s.

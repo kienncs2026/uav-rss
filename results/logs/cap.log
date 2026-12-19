@@ -1,0 +1,11 @@
+python -B -u -m experiments.energy_tradeoff.ring_cap --write
+selected {'sd': 2, 'radius': np.float64(11.0), 'seconds': np.float64(64.56493439780274), 'joules': np.float64(10361.9154876814), 'validation': 2.298441138860123, 'seed': 1301002, 'n': 1024}
+selected {'sd': 4, 'radius': np.float64(14.0), 'seconds': np.float64(68.53718923356713), 'joules': np.float64(10937.892438867235), 'validation': 3.4403125795886424, 'seed': 1301004, 'n': 1024}
+selected {'sd': 8, 'radius': np.float64(20.831410422102337), 'seconds': np.float64(77.58255692832955), 'joules': np.float64(12249.470754607784), 'validation': 4.939033031599836, 'seed': 1301008, 'n': 1024}
+2 exact radius=20.8314104 joules=12249.4708 pair=2.22208672 circle=2.4160215 delta=-0.19393478 lo=-0.240297438 hi=-0.147650614 grid=4.83722905e-05 quad=1.77635684e-15
+2 cap radius=11 joules=10361.9155 pair=2.22208672 circle=2.27026382 delta=-0.0481771051 lo=-0.0849514308 hi=-0.0101486913 grid=4.83722905e-05 quad=1.77635684e-15
+4 exact radius=20.8314104 joules=12249.4708 pair=3.3323516 circle=3.62805747 delta=-0.295705867 lo=-0.387411145 hi=-0.205425016 grid=0.00121423667 quad=2.66453526e-15
+4 cap radius=14 joules=10937.8924 pair=3.3323516 circle=3.46543254 delta=-0.133080939 lo=-0.208645715 hi=-0.0548461741 grid=0.00121423667 quad=2.66453526e-15
+8 exact radius=20.8314104 joules=12249.4708 pair=4.95414418 circle=4.89833814 delta=0.0558060396 lo=-0.0920902834 hi=0.205772839 grid=4.17981183e-05 quad=7.10542736e-15
+8 cap radius=20.8314104 joules=12249.4708 pair=4.95414418 circle=4.89833814 delta=0.0558060396 lo=-0.0920902834 hi=0.205772839 grid=4.17981183e-05 quad=7.10542736e-15
+Exit 0. Elapsed 71.21 s.

@@ -1,0 +1,3 @@
+python -B -u -m analysis.biexp_cells
+{"H": [5, 15], "rho_max": "1/2", "radii": ["4/5", "9/5"], "cells": 87, "covered_H": [5.0, 15.0], "min_certified_gain": 0.010476092758491028, "target": 0.01, "seconds": 192.1}
+Exit 0. Elapsed 201.50 s.

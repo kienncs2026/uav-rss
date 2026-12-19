@@ -1,0 +1,42 @@
+reference,rerun,rows,fields,max_abs_error,failures
+biexp_cells.csv,biexp_cells.csv,87,609,0.0,0
+biexp_split.csv,biexp_split.csv,30,450,3.81817675254581e-08,0
+fig1a_dual_circle_waypoints.csv,fig1a_dual_circle_waypoints.csv,26,104,0.0,0
+fig1b_speb_vs_kappa.csv,fig1b_speb_vs_kappa.csv,114,570,0.0,0
+fig1c_tableS1_rmse_differences.csv,fig1c_tableS1_rmse_differences.csv,8,80,0.0,0
+fig2_kkt.csv,fig2_kkt.csv,700,3500,1.9359824854348062e-10,0
+fig2_radius.csv,fig2_radius.csv,900,3600,3.3172361524336225e-08,0
+fig4_ambiguity.csv,fig4_ambiguity.csv,480,1440,8.881784197001252e-16,0
+fig5_pooled_rmse.csv,fig5_pooled_rmse.csv,4,28,8.881784197001252e-16,0
+figS1_all_comparisons.csv,figS1_all_comparisons.csv,54,486,0.0,0
+figS1ab_designs_sigma8.csv,figS1ab_designs_sigma8.csv,48,192,0.0,0
+figS1c_dual_minus_perturbed.csv,figS1c_dual_minus_perturbed.csv,3,18,0.0,0
+figS2_rmse_vs_energy.csv,figS2_rmse_vs_energy.csv,84,672,0.0,0
+figS2_twenty_packets.csv,figS2_twenty_packets.csv,6,54,0.0,0
+measured_ratios.csv,measured_ratios.csv,15,255,0.0,0
+prop5_cells.csv,prop5_cells.csv,160,1120,0.0,0
+table1_cells_R1.csv,table1_cells_R1.csv,87,870,0.0,0
+table1_cells_R2.csv,table1_cells_R2.csv,43,430,0.0,0
+table1_cells_R3.csv,table1_cells_R3.csv,111,1110,0.0,0
+table1_cells_R4.csv,table1_cells_R4.csv,253,2530,0.0,0
+table1_cells_R5.csv,table1_cells_R5.csv,207,2070,0.0,0
+table1_cells_R6.csv,table1_cells_R6.csv,344,3440,0.0,0
+table1_rational_replay.csv,table1_rational_replay.csv,7,35,0.0,0
+table1_summary.csv,table1_summary.csv,6,54,0.0,0
+table2_all_cases.csv,table3_all_cases.csv,18,162,0.0,0
+table2_unknown_exponent.csv,table3_unknown_exponent.csv,3,21,0.0,0
+table3_known_exponent.csv,table4_known_exponent.csv,4,56,0.0,0
+tableS2_unknown_exponent_designs.csv,tableS2_unknown_exponent_designs.csv,12,108,0.0,0
+tableS3_energy_matched_all_levels.csv,tableS3_energy_matched_all_levels.csv,42,462,0.0,0
+tableS4_accel_missions.csv,tableS4_accel_missions.csv,36,396,3.637978807091713e-12,0
+tableS5_accel_thresholds.csv,tableS5_accel_thresholds.csv,8,72,0.0,0
+tableS6_calibration_sets.csv,tableS6_calibration_sets.csv,5,55,0.0,0
+tableS7_runs_median_altitude.csv,tableS7_runs_median_altitude.csv,65,975,0.0,0
+v23_bayes_contrasts.csv,bayes_contrasts.csv,16,128,1.8207657603852567e-14,0
+v23_bayes_grid_check.csv,bayes_grid_check.csv,24,96,8.881784197001252e-16,0
+v23_bayes_routes.csv,bayes_routes.csv,24,264,1.8189894035458565e-12,0
+v23_bayes_seed_rmse.csv,bayes_seed_rmse.csv,96,480,8.881784197001252e-16,0
+v23_bayes_trial_errors.npz sigma1,bayes_trial_errors.npz,4096,24576,7.105427357601002e-15,0
+v23_bayes_trial_errors.npz sigma2,bayes_trial_errors.npz,4096,24576,2.1316282072803006e-14,0
+v23_bayes_trial_errors.npz sigma4,bayes_trial_errors.npz,4096,24576,9.947598300641403e-14,0
+v23_bayes_trial_errors.npz sigma8,bayes_trial_errors.npz,4096,24576,7.958078640513122e-13,0

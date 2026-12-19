@@ -1,0 +1,26 @@
+python -B -u -m analysis.replay --full --jobs 6
+{"check": "P4", "single_lower": 0.5210357356957175, "dual_upper": 0.45118078893113545, "gain_percent": 13.406939673976039, "decagon_upper": 0.4908394100352123, "free_averaging_gain_percent": 8.440305724078188}
+{"check": "P5", "endpoint_checks": 160, "min_gain_at_zero": 0.1300784895907408, "min_gain_at_half": 0.06681126796053626}
+{"check": "Theorem 4 counterexample", "endpoints": ["79/121", "-5/121"]}
+{"check": "Table I CSV continuity", "row": "R1", "cells": 87, "reported_min": 0.010034154362132916}
+{"check": "Table I CSV continuity", "row": "R2", "cells": 43, "reported_min": 0.010414033299268044}
+{"check": "Table I CSV continuity", "row": "R3", "cells": 111, "reported_min": 0.0051339707867723875}
+{"check": "Table I CSV continuity", "row": "R4", "cells": 253, "reported_min": 0.005005867305357531}
+{"check": "Table I CSV continuity", "row": "R5", "cells": 207, "reported_min": 0.005013377459184376}
+{"check": "Table I CSV continuity", "row": "R6", "cells": 344, "reported_min": 0.005004119079160742}
+{"check": "calibration range coverage", "data_set": "2025-02-19 (+2025-02-20)", "rho": 0.1876647173963678, "kappa": [0.7697295540966788, 1.1638824506344219]}
+{"check": "calibration range coverage", "data_set": "2025-04-01 (+2025-04-02)", "rho": 0.02030585518532771, "kappa": [1.9327426799757241, 6.101454801511128]}
+{"check": "calibration range coverage", "data_set": "location 1", "rho": 0.08035044270057659, "kappa": [0.29893855088619325, 1.0939020588379513]}
+{"check": "calibration range coverage", "data_set": "location 2", "rho": 0.12425936191742196, "kappa": [0.34070124394365464, 1.1754111486773164]}
+{"check": "calibration range coverage", "data_set": "location 3", "rho": 0.1697811425579656, "kappa": [0.7524765482806475, 2.5746412610522285]}
+{"check": "recorded altitude mission limits", "runs": 65, "feasible": 0}
+{"check": "Table IV to Fig.1(c)", "contrasts": 8}
+{"check": "rational replay", "row": "R1", "partition": "original", "cells": 87, "endpoint_checks": 174, "guaranteed_floor": "0.010061190097"}
+{"check": "rational replay", "row": "R2", "partition": "original", "cells": 43, "endpoint_checks": 86, "guaranteed_floor": "0.010473134666"}
+{"check": "rational replay", "row": "R3", "partition": "original", "cells": 111, "endpoint_checks": 222, "guaranteed_floor": "0.005149003424"}
+{"check": "rational replay", "row": "R4", "partition": "refined", "cells": 253, "endpoint_checks": 506, "guaranteed_floor": "0.005043309773"}
+{"check": "rational replay", "row": "R5", "partition": "original", "cells": 207, "endpoint_checks": 414, "guaranteed_floor": "0.005031586108"}
+{"check": "rational replay", "row": "R6", "partition": "refined", "cells": 344, "endpoint_checks": 688, "guaranteed_floor": "0.005037705545"}
+{"check": "rational replay", "row": "biexp", "partition": "original", "cells": 87, "endpoint_checks": 174, "guaranteed_floor": "0.010505065314"}
+PASS
+Exit 0. Elapsed 219.36 s.

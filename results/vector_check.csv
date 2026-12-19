@@ -1,0 +1,5 @@
+panel,strokes,vertices,max_normalized_vertex_distance,limit,status
+Fig2_Radial_Optimality.pdf,32,388,0.000549198439525723,0.001,PASS
+Fig3_Mission_Feasibility.pdf,28,64,5.41456768310411e-09,0.001,PASS
+Fig4_RSS_Identifiability.pdf,16,286,5.996315983350743e-09,0.001,PASS
+Fig5_Bayesian_Selection.pdf,38,84,5.437148778267696e-09,0.001,PASS

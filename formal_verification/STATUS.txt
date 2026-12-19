@@ -1,0 +1,7 @@
+Verification environment: Lean 4.19.0 (6caaee842e94), mathlib v4.19.0.
+The mathematical source is V18, not a modified manuscript.
+See algebra_check.log and certificate_check.log.
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b.
+UavRss.lean: exit 0, 27 theorems, all have standard classical axioms only.
+Certificate.lean: exit 0, 4 native_decide certificates, including all 160 endpoints.
+No sorryAx or Lean errors in final logs. Two harmless linter warnings in algebra log.

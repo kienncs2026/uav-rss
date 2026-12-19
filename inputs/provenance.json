@@ -1,0 +1,34 @@
+{
+  "base": "TVT",
+  "base_manifest_sha256": "612aa2ed0c4df6dfaf4a109730149662fdf7a570e7b6334f8ad20c4c1aa18c7b",
+  "base_manifest_verified": 179,
+  "archived_lean": "V18 integrity only",
+  "overleaf_source": {
+    "cover_letter.pdf": "0b3877e37853cf86bd612bf3cfb5824eb3657cec62ef9f54ecbce7f4b0afa0fb",
+    "IEEEtran.cls": "0e8ac35c81c014754516c838a4845dce2bbba2a06bf359748713f1cd118ea679",
+    "main.tex": "4c5cb6b72e69f805410e3a6a2fee7e71f93e65bc2325225ee830b9b7de9df44f",
+    "supplementary.tex": "41b15b234deefca410926435693c1ac9a37ee81d11113c96ea8a7de8c809d5aa",
+    "figures/Fig2_Radial_Optimality.pdf": "5d7f0da5b23cb22a31bd274a4c83ddeb812bbc3673bde263f9bc182921d64c5d",
+    "figures/Fig3_Mission_Feasibility.pdf": "d3e94d8b682219c0c1c17802b3bc1256c485839f73202928a27699fbf7553cc5",
+    "figures/Fig4_RSS_Identifiability.pdf": "40354449cfec40ef5f61264a3f1bf92509b0a0e37ecad0a1b919042a76daeab9",
+    "figures/Fig5_Bayesian_Selection.pdf": "5c4ca8af96ea184b7c528cdc5d21b41e2484e9b25cdabc36c1c9374598024383"
+  },
+  "primary_inputs": {
+    "afar_analysis.npz": "14823f2793b5f6a18a66562ab623cc1070d4c5e2158864e31182cf1444497dfb",
+    "afar_manifest.json": "b739d231caac424808d060fe924b6b7b32eaf0dd9edf2fbd74f9dc5662c5884c",
+    "dataset.zip": "29c9715ca39d297ac7f00142958dc959fa154c34d684d32adeebe5f97681cc84",
+    "panel_hashes.json": "c05f617c59254fd785df228626aa8aef09405ca1fa124d1fb3d9b2e25e0d3b5d",
+    "paper_blocks.json": "bacdcb4a4c34f15309265b0f2f2713e66c69a2bf23935ba8db6676e80bfa8052",
+    "prop5_cells.csv": "b92502a10e2232d31235a34b5ed5893c8d0682b07b8a33328b4fe5cc41b86f14",
+    "README.txt": "40571f1f714a7a6a81966173a5e00fbc7657ad0343681a7c4efa901fd5af681e",
+    "SOURCES.md": "a7be3ea2a7e3cc58edaf4804990856cc0fe6c0a012f66044e3a1029759c7e763"
+  },
+  "prior_simulation_families": [
+    "radial_design",
+    "identifiability",
+    "bayesian",
+    "energy_tradeoff",
+    "multi_device"
+  ],
+  "current_release": "v16"
+}

@@ -1,0 +1,34 @@
+python -B -u -m analysis.biexp_split
+(a) split asymptotics
+  exponential kappa=1/2    h in [1e-4,1e-2] c=  2.0000 fitted A=1.271694 predicted 2c/(pi r)=1.273240 rel.err=1.21e-03
+  exponential kappa=1/2    h in [1e-5,1e-3] c=  2.0000 fitted A=1.273215 predicted 2c/(pi r)=1.273240 rel.err=1.89e-05
+  exponential kappa=1/2    h in [1e-6,1e-4] c=  2.0000 fitted A=1.273239 predicted 2c/(pi r)=1.273240 rel.err=2.57e-07
+  AERIQ at H=8 m           h in [1e-4,1e-2] c=  1.0797 fitted A=0.686752 predicted 2c/(pi r)=0.687346 rel.err=8.64e-04
+  AERIQ at H=8 m           h in [1e-5,1e-3] c=  1.0797 fitted A=0.687336 predicted 2c/(pi r)=0.687346 rel.err=1.33e-05
+  AERIQ at H=8 m           h in [1e-6,1e-4] c=  1.0797 fitted A=0.687346 predicted 2c/(pi r)=0.687346 rel.err=1.80e-07
+  AERIQ at H=30 m          h in [1e-4,1e-2] c=  4.0488 fitted A=2.563293 predicted 2c/(pi r)=2.577546 rel.err=5.53e-03
+  AERIQ at H=30 m          h in [1e-5,1e-3] c=  4.0488 fitted A=2.577304 predicted 2c/(pi r)=2.577546 rel.err=9.40e-05
+  AERIQ at H=30 m          h in [1e-6,1e-4] c=  4.0488 fitted A=2.577543 predicted 2c/(pi r)=2.577546 rel.err=1.33e-06
+  AERIQ at H=110 m         h in [1e-4,1e-2] c= 14.8456 fitted A=9.036439 predicted 2c/(pi r)=9.451002 rel.err=4.39e-02
+  AERIQ at H=110 m         h in [1e-5,1e-3] c= 14.8456 fitted A=9.442229 predicted 2c/(pi r)=9.451002 rel.err=9.28e-04
+  AERIQ at H=110 m         h in [1e-6,1e-4] c= 14.8456 fitted A=9.450868 predicted 2c/(pi r)=9.451002 rel.err=1.42e-05
+(b) finite gains, 24-packet dual circle vs single circle with <=28 packets
+  H=   8 m rho=0.0: single>=0.42589 (x*=1.128) best dual=0.35365 radii=(0.824,2.139)H gain= 16.96%  fixed(1,2)H gain= 14.44%
+  H=   8 m rho=0.2: single>=0.45483 (x*=1.116) best dual=0.39595 radii=(0.820,2.002)H gain= 12.95%  fixed(1,2)H gain= 10.95%
+  H=   8 m rho=0.5: single>=0.49815 (x*=1.102) best dual=0.45718 radii=(0.816,1.839)H gain=  8.22%  fixed(1,2)H gain=  6.44%
+  H=  30 m rho=0.0: single>=0.26665 (x*=1.120) best dual=0.26392 radii=(0.775,1.317)H gain=  1.02%  fixed(1,2)H gain= -9.68%
+  H=  30 m rho=0.2: single>=0.29556 (x*=1.109) best dual=0.29955 radii=(0.785,1.304)H gain= -1.35%  fixed(1,2)H gain=-12.87%
+  H=  30 m rho=0.5: single>=0.33882 (x*=1.096) best dual=0.35265 radii=(0.798,1.286)H gain= -4.08%  fixed(1,2)H gain=-16.59%
+  H=  50 m rho=0.0: single>=0.24567 (x*=1.060) best dual=0.27334 radii=(0.743,1.183)H gain=-11.26%  fixed(1,2)H gain=-24.84%
+  H=  50 m rho=0.2: single>=0.27433 (x*=1.054) best dual=0.30853 radii=(0.760,1.177)H gain=-12.47%  fixed(1,2)H gain=-26.78%
+  H=  50 m rho=0.5: single>=0.31729 (x*=1.046) best dual=0.36093 radii=(0.779,1.171)H gain=-13.76%  fixed(1,2)H gain=-28.97%
+  H=  70 m rho=0.0: single>=0.23581 (x*=1.076) best dual=0.28395 radii=(0.760,1.210)H gain=-20.41%  fixed(1,2)H gain=-30.34%
+  H=  70 m rho=0.2: single>=0.26452 (x*=1.067) best dual=0.31901 radii=(0.778,1.190)H gain=-20.60%  fixed(1,2)H gain=-31.62%
+  H=  70 m rho=0.5: single>=0.30752 (x*=1.056) best dual=0.37114 radii=(0.799,1.173)H gain=-20.69%  fixed(1,2)H gain=-33.10%
+  H=  90 m rho=0.0: single>=0.22453 (x*=1.139) best dual=0.28580 radii=(0.788,1.355)H gain=-27.29%  fixed(1,2)H gain=-33.21%
+  H=  90 m rho=0.2: single>=0.25351 (x*=1.117) best dual=0.32134 radii=(0.805,1.292)H gain=-26.76%  fixed(1,2)H gain=-34.02%
+  H=  90 m rho=0.5: single>=0.29681 (x*=1.096) best dual=0.37377 radii=(0.826,1.236)H gain=-25.93%  fixed(1,2)H gain=-35.03%
+  H= 110 m rho=0.0: single>=0.21015 (x*=1.231) best dual=0.27979 radii=(0.824,1.517)H gain=-33.14%  fixed(1,2)H gain=-36.78%
+  H= 110 m rho=0.2: single>=0.23976 (x*=1.188) best dual=0.31618 radii=(0.833,1.420)H gain=-31.87%  fixed(1,2)H gain=-36.84%
+  H= 110 m rho=0.5: single>=0.28364 (x*=1.148) best dual=0.36946 radii=(0.848,1.329)H gain=-30.26%  fixed(1,2)H gain=-37.17%
+Exit 0. Elapsed 8.25 s.

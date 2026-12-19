@@ -1,0 +1,14 @@
+python -B -u -m scripts.make_tables
+table1_rows.tex: 6 lines
+table3_rows.tex: 3 lines
+table4_rows.tex: 4 lines
+tableS1_rows.tex: 8 lines
+tableS2_rows.tex: 12 lines
+tableS3_rows.tex: 6 lines
+tableS4_rows.tex: 31 lines
+tableS5_rows.tex: 4 lines
+tableS6_rows.tex: 5 lines
+tableS7_rows.tex: 5 lines
+table2_rows.tex: 7 lines
+table5_rows.tex: 8 lines
+Exit 0. Elapsed 2.27 s.

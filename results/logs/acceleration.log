@@ -1,0 +1,10 @@
+python -B -u -m analysis.accel_energy
+{'n': 12, 'waypoints': 24, 'model': 'constant', 'convention': 'added', 'a_min_any_speed': None, 'speeds_at_a_min': '', 'a_min_at_6_m_s': None, 'feasible_grid_points': 0, 'grid_points': 20988}
+{'n': 12, 'waypoints': 24, 'model': 'constant', 'convention': 'overlapped', 'a_min_any_speed': None, 'speeds_at_a_min': '', 'a_min_at_6_m_s': None, 'feasible_grid_points': 0, 'grid_points': 20988}
+{'n': 12, 'waypoints': 24, 'model': 'rotary', 'convention': 'added', 'a_min_any_speed': None, 'speeds_at_a_min': '', 'a_min_at_6_m_s': None, 'feasible_grid_points': 0, 'grid_points': 20988}
+{'n': 12, 'waypoints': 24, 'model': 'rotary', 'convention': 'overlapped', 'a_min_any_speed': None, 'speeds_at_a_min': '', 'a_min_at_6_m_s': None, 'feasible_grid_points': 0, 'grid_points': 20988}
+{'n': 10, 'waypoints': 20, 'model': 'constant', 'convention': 'added', 'a_min_any_speed': 14.5, 'speeds_at_a_min': '6.75-7.00', 'a_min_at_6_m_s': 15.5, 'feasible_grid_points': 5622, 'grid_points': 20988}
+{'n': 10, 'waypoints': 20, 'model': 'constant', 'convention': 'overlapped', 'a_min_any_speed': 2.8, 'speeds_at_a_min': '4.50-15.00', 'a_min_at_6_m_s': 2.8, 'feasible_grid_points': 16078, 'grid_points': 20988}
+{'n': 10, 'waypoints': 20, 'model': 'rotary', 'convention': 'added', 'a_min_any_speed': 16.0, 'speeds_at_a_min': '7.00-7.25', 'a_min_at_6_m_s': 18.2, 'feasible_grid_points': 5033, 'grid_points': 20988}
+{'n': 10, 'waypoints': 20, 'model': 'rotary', 'convention': 'overlapped', 'a_min_any_speed': 3.6, 'speeds_at_a_min': '5.25-15.00', 'a_min_at_6_m_s': 3.6, 'feasible_grid_points': 15200, 'grid_points': 20988}
+Exit 0. Elapsed 10.14 s.

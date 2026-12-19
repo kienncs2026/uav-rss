@@ -1,0 +1,3 @@
+python -B -u -m analysis.kappa_cells R3
+{"row": "R3", "cells": 111, "complete": true, "kappa": [1.6, 2.2], "rho_max": "1/5", "radii": ["11/20", "21/20"], "min_gain": 0.0051339707867723875, "target": 0.005, "seconds": 122.4}
+Exit 0. Elapsed 131.53 s.

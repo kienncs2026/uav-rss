@@ -1,0 +1,9 @@
+n,waypoints,model,convention,a_min_any_speed,speeds_at_a_min,a_min_at_6_m_s,feasible_grid_points,grid_points
+12,24,constant,added,,,,0,20988
+12,24,constant,overlapped,,,,0,20988
+12,24,rotary,added,,,,0,20988
+12,24,rotary,overlapped,,,,0,20988
+10,20,constant,added,14.5,6.75-7.00,15.5,5622,20988
+10,20,constant,overlapped,2.8,4.50-15.00,2.8,16078,20988
+10,20,rotary,added,16.0,7.00-7.25,18.2,5033,20988
+10,20,rotary,overlapped,3.6,5.25-15.00,3.6,15200,20988

@@ -1,0 +1,3 @@
+python -B -u -m experiments.radial_design.study
+[('single24', np.float64(73.999), np.float64(11929.9), np.float64(0.554024)), ('single28', np.float64(84.327), np.float64(13627.4), np.float64(0.537113)), ('double24', np.float64(88.109), np.float64(13975.9), np.float64(0.451175))]
+Exit 0. Elapsed 3.62 s.

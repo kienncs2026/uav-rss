@@ -1,0 +1,154 @@
+\documentclass[10pt,tikz,border=0pt]{standalone}
+\usepackage{mathptmx}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{redwood}{HTML}{AD3C10}
+\definecolor{azure}{HTML}{2355A1}
+\definecolor{plum}{HTML}{783D80}
+\definecolor{ink}{HTML}{13191F}
+\definecolor{gridline}{HTML}{D8DFE2}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt,line cap=round,line join=round,
+every node/.style={inner sep=0pt,outer sep=0pt,font=\normalfont\fontsize{10}{12}\selectfont,text=black}]
+
+\path[use as bounding box] (0,0) rectangle (516,178);
+\begin{scope}[overlay]
+\node[anchor=center,rotate=0] at (91.000,170.000) {\textbf{(a)} Dual-circle trajectory};
+\node[anchor=center,rotate=0] at (266.000,170.000) {\textbf{(b)} SPEB at nominal position};
+\node[anchor=center,rotate=0] at (442.000,170.000) {\textbf{(c)} Posterior RMSE};
+\draw[gridline,line width=0.42pt,] (43.611,30.000) -- (43.611,149.000);
+\node[anchor=center,rotate=0] at (43.611,22.000) {--16};
+\draw[gridline,line width=0.42pt,] (70.056,30.000) -- (70.056,149.000);
+\node[anchor=center,rotate=0] at (70.056,22.000) {--8};
+\draw[gridline,line width=0.42pt,] (96.500,30.000) -- (96.500,149.000);
+\node[anchor=center,rotate=0] at (96.500,22.000) {0};
+\draw[gridline,line width=0.42pt,] (122.944,30.000) -- (122.944,149.000);
+\node[anchor=center,rotate=0] at (122.944,22.000) {8};
+\draw[gridline,line width=0.42pt,] (149.389,30.000) -- (149.389,149.000);
+\node[anchor=center,rotate=0] at (149.389,22.000) {16};
+\draw[gridline,line width=0.42pt,] (37.000,36.611) -- (156.000,36.611);
+\node[anchor=east,rotate=0] at (33.000,36.611) {--16};
+\draw[gridline,line width=0.42pt,] (37.000,63.056) -- (156.000,63.056);
+\node[anchor=east,rotate=0] at (33.000,63.056) {--8};
+\draw[gridline,line width=0.42pt,] (37.000,89.500) -- (156.000,89.500);
+\node[anchor=east,rotate=0] at (33.000,89.500) {0};
+\draw[gridline,line width=0.42pt,] (37.000,115.944) -- (156.000,115.944);
+\node[anchor=east,rotate=0] at (33.000,115.944) {8};
+\draw[gridline,line width=0.42pt,] (37.000,142.389) -- (156.000,142.389);
+\node[anchor=east,rotate=0] at (33.000,142.389) {16};
+\draw[ink,line width=0.65pt,] (37.000,149.000) -- (37.000,30.000) -- (156.000,30.000);
+\node[anchor=center,rotate=0] at (96.500,9.000) {East (m)};
+\node[anchor=center,rotate=90] at (8.000,89.500) {North (m)};
+\draw[ink,line width=0.86pt,] (96.500,89.500) -- (122.944,89.500) -- (119.402,102.722) -- (109.722,112.402) -- (96.500,115.944) -- (83.278,112.402) -- (73.598,102.722) -- (70.056,89.500) -- (73.598,76.278) -- (83.278,66.598) -- (96.500,63.056) -- (109.722,66.598) -- (119.402,76.278) -- (142.303,63.056) -- (122.944,43.697) -- (96.500,36.611) -- (70.056,43.697) -- (50.697,63.056) -- (43.611,89.500) -- (50.697,115.944) -- (70.056,135.303) -- (96.500,142.389) -- (122.944,135.303) -- (142.303,115.944) -- (149.389,89.500) -- (96.500,89.500);
+\draw[draw=white,fill=sea,line width=0.60pt] (122.944,89.500) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (119.402,102.722) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (109.722,112.402) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (96.500,115.944) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (83.278,112.402) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (73.598,102.722) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (70.056,89.500) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (73.598,76.278) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (83.278,66.598) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (96.500,63.056) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (109.722,66.598) circle[radius=2.65pt];
+\draw[draw=white,fill=sea,line width=0.60pt] (119.402,76.278) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (142.303,63.056) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (122.944,43.697) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (96.500,36.611) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (70.056,43.697) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (50.697,63.056) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (43.611,89.500) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (50.697,115.944) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (70.056,135.303) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (96.500,142.389) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (122.944,135.303) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (142.303,115.944) circle[radius=2.65pt];
+\draw[draw=white,fill=redwood,line width=0.60pt] (149.389,89.500) circle[radius=2.65pt];
+\fill[ink] (94.400,87.400) rectangle (98.600,91.600);
+\draw[gridline,line width=0.42pt,] (207.000,30.000) -- (207.000,132.000);
+\node[anchor=center,rotate=0] at (207.000,22.000) {0};
+\draw[gridline,line width=0.42pt,] (249.333,30.000) -- (249.333,132.000);
+\node[anchor=center,rotate=0] at (249.333,22.000) {0.5};
+\draw[gridline,line width=0.42pt,] (291.667,30.000) -- (291.667,132.000);
+\node[anchor=center,rotate=0] at (291.667,22.000) {1};
+\draw[gridline,line width=0.42pt,] (334.000,30.000) -- (334.000,132.000);
+\node[anchor=center,rotate=0] at (334.000,22.000) {1.5};
+\draw[gridline,line width=0.42pt,] (207.000,30.000) -- (334.000,30.000);
+\node[anchor=east,rotate=0] at (203.000,30.000) {0.1};
+\draw[gridline,line width=0.42pt,] (207.000,64.000) -- (334.000,64.000);
+\node[anchor=east,rotate=0] at (203.000,64.000) {0.3};
+\draw[gridline,line width=0.42pt,] (207.000,98.000) -- (334.000,98.000);
+\node[anchor=east,rotate=0] at (203.000,98.000) {0.5};
+\draw[gridline,line width=0.42pt,] (207.000,132.000) -- (334.000,132.000);
+\node[anchor=east,rotate=0] at (203.000,132.000) {0.7};
+\draw[ink,line width=0.65pt,] (207.000,132.000) -- (207.000,30.000) -- (334.000,30.000);
+\node[anchor=center,rotate=0] at (270.500,9.000) {Decorrelation distance / altitude};
+\node[anchor=center,rotate=90] at (178.000,81.000) {Normalized SPEB};
+\draw[redwood,line width=1.30pt,dash pattern=on 5pt off 2.2pt] (195.000,153.000) -- (210.000,153.000);
+\node[anchor=west,rotate=0] at (214.000,153.000) {Relaxed bound (num.)};
+\draw[sea,line width=1.30pt,] (195.000,141.000) -- (210.000,141.000);
+\node[anchor=west,rotate=0] at (214.000,141.000) {Dual circle, 24 packets};
+\draw[redwood,line width=1.18pt,dash pattern=on 5pt off 2.2pt] (217.583,46.528) -- (218.642,48.646) -- (219.700,50.749) -- (220.758,52.839) -- (221.817,54.914) -- (222.875,56.976) -- (223.933,59.023) -- (224.992,61.056) -- (226.050,63.074) -- (227.108,65.077) -- (228.167,67.063) -- (229.225,69.033) -- (230.283,70.984) -- (231.342,72.917) -- (232.400,74.830) -- (233.458,76.723) -- (234.517,78.592) -- (235.575,80.439) -- (236.633,82.260) -- (237.692,84.055) -- (238.750,85.822) -- (239.808,87.559) -- (240.867,89.266) -- (241.925,90.940) -- (242.983,92.579) -- (244.042,94.183) -- (245.100,95.750) -- (246.158,97.278) -- (247.217,98.766) -- (248.275,100.212) -- (249.333,101.616) -- (250.392,102.975) -- (251.450,104.289) -- (252.508,105.556) -- (253.567,106.777) -- (254.625,107.950) -- (255.683,109.074) -- (256.742,110.150) -- (257.800,111.177) -- (258.858,112.155) -- (259.917,113.084) -- (260.975,113.965) -- (262.033,114.798) -- (263.092,115.582) -- (264.150,116.321) -- (265.208,117.013) -- (266.267,117.659) -- (267.325,118.262) -- (268.383,118.822) -- (269.442,119.340) -- (270.500,119.817) -- (271.558,120.255) -- (272.617,120.655) -- (273.675,121.019) -- (274.733,121.347) -- (275.792,121.641) -- (276.850,121.902) -- (277.908,122.132) -- (278.967,122.332) -- (280.025,122.503) -- (281.083,122.647) -- (282.142,122.765) -- (283.200,122.857) -- (284.258,122.926) -- (285.317,122.972) -- (286.375,122.996) -- (287.433,123.000) -- (288.492,122.984) -- (289.550,122.950) -- (290.608,122.898) -- (291.667,122.830) -- (292.725,122.745) -- (293.783,122.646) -- (294.842,122.532) -- (295.900,122.405) -- (296.958,122.266) -- (298.017,122.114) -- (299.075,121.951) -- (300.133,121.777) -- (301.192,121.594) -- (302.250,121.401) -- (303.308,121.198) -- (304.367,120.988) -- (305.425,120.770) -- (306.483,120.544) -- (307.542,120.311) -- (308.600,120.072) -- (309.658,119.826) -- (310.717,119.575) -- (311.775,119.319) -- (312.833,119.058) -- (313.892,118.792) -- (314.950,118.521) -- (316.008,118.247) -- (317.067,117.969) -- (318.125,117.688) -- (319.183,117.403) -- (320.242,117.116) -- (321.300,116.825) -- (322.358,116.533) -- (323.417,116.238) -- (324.475,115.941) -- (325.533,115.642) -- (326.592,115.342) -- (327.650,115.040) -- (328.708,114.737) -- (329.767,114.432) -- (330.825,114.127) -- (331.883,113.821) -- (332.942,113.514) -- (334.000,113.206);
+\draw[draw=white,fill=redwood,line width=0.60pt] (249.333,101.616) circle[radius=2.80pt];
+\draw[sea,line width=1.18pt,] (217.583,63.513) -- (218.642,63.804) -- (219.700,64.159) -- (220.758,64.577) -- (221.817,65.056) -- (222.875,65.594) -- (223.933,66.190) -- (224.992,66.840) -- (226.050,67.542) -- (227.108,68.292) -- (228.167,69.089) -- (229.225,69.928) -- (230.283,70.807) -- (231.342,71.721) -- (232.400,72.668) -- (233.458,73.643) -- (234.517,74.645) -- (235.575,75.668) -- (236.633,76.711) -- (237.692,77.769) -- (238.750,78.841) -- (239.808,79.922) -- (240.867,81.011) -- (241.925,82.104) -- (242.983,83.200) -- (244.042,84.296) -- (245.100,85.389) -- (246.158,86.478) -- (247.217,87.560) -- (248.275,88.635) -- (249.333,89.700) -- (250.392,90.754) -- (251.450,91.795) -- (252.508,92.823) -- (253.567,93.836) -- (254.625,94.833) -- (255.683,95.813) -- (256.742,96.776) -- (257.800,97.721) -- (258.858,98.647) -- (259.917,99.553) -- (260.975,100.440) -- (262.033,101.306) -- (263.092,102.151) -- (264.150,102.976) -- (265.208,103.780) -- (266.267,104.563) -- (267.325,105.324) -- (268.383,106.064) -- (269.442,106.783) -- (270.500,107.481) -- (271.558,108.157) -- (272.617,108.812) -- (273.675,109.447) -- (274.733,110.061) -- (275.792,110.654) -- (276.850,111.227) -- (277.908,111.780) -- (278.967,112.313) -- (280.025,112.826) -- (281.083,113.321) -- (282.142,113.796) -- (283.200,114.253) -- (284.258,114.691) -- (285.317,115.112) -- (286.375,115.514) -- (287.433,115.900) -- (288.492,116.269) -- (289.550,116.621) -- (290.608,116.956) -- (291.667,117.276) -- (292.725,117.581) -- (293.783,117.870) -- (294.842,118.144) -- (295.900,118.404) -- (296.958,118.650) -- (298.017,118.882) -- (299.075,119.100) -- (300.133,119.306) -- (301.192,119.498) -- (302.250,119.679) -- (303.308,119.847) -- (304.367,120.003) -- (305.425,120.148) -- (306.483,120.282) -- (307.542,120.405) -- (308.600,120.517) -- (309.658,120.619) -- (310.717,120.711) -- (311.775,120.793) -- (312.833,120.867) -- (313.892,120.930) -- (314.950,120.986) -- (316.008,121.032) -- (317.067,121.070) -- (318.125,121.100) -- (319.183,121.122) -- (320.242,121.137) -- (321.300,121.144) -- (322.358,121.145) -- (323.417,121.138) -- (324.475,121.124) -- (325.533,121.104) -- (326.592,121.078) -- (327.650,121.046) -- (328.708,121.008) -- (329.767,120.964) -- (330.825,120.915) -- (331.883,120.860) -- (332.942,120.800) -- (334.000,120.735);
+\draw[draw=white,fill=sea,line width=0.60pt] (249.333,89.700) circle[radius=2.80pt];
+\draw[gridline,line width=0.42pt,] (399.625,30.000) -- (399.625,132.000);
+\node[anchor=center,rotate=0] at (399.625,22.000) {1};
+\draw[gridline,line width=0.42pt,] (430.875,30.000) -- (430.875,132.000);
+\node[anchor=center,rotate=0] at (430.875,22.000) {2};
+\draw[gridline,line width=0.42pt,] (462.125,30.000) -- (462.125,132.000);
+\node[anchor=center,rotate=0] at (462.125,22.000) {4};
+\draw[gridline,line width=0.42pt,] (493.375,30.000) -- (493.375,132.000);
+\node[anchor=center,rotate=0] at (493.375,22.000) {8};
+\draw[gridline,line width=0.42pt,] (384.000,34.533) -- (509.000,34.533);
+\node[anchor=east,rotate=0] at (380.000,34.533) {--0.2};
+\draw[gridline,line width=0.42pt,] (384.000,57.200) -- (509.000,57.200);
+\node[anchor=east,rotate=0] at (380.000,57.200) {--0.1};
+\draw[gridline,line width=0.42pt,] (384.000,79.867) -- (509.000,79.867);
+\node[anchor=east,rotate=0] at (380.000,79.867) {0};
+\draw[gridline,line width=0.42pt,] (384.000,102.533) -- (509.000,102.533);
+\node[anchor=east,rotate=0] at (380.000,102.533) {0.1};
+\draw[gridline,line width=0.42pt,] (384.000,125.200) -- (509.000,125.200);
+\node[anchor=east,rotate=0] at (380.000,125.200) {0.2};
+\draw[ink,line width=0.65pt,] (384.000,132.000) -- (384.000,30.000) -- (509.000,30.000);
+\node[anchor=center,rotate=0] at (446.500,9.000) {Prior std. dev. per axis (m)};
+\node[anchor=center,rotate=90] at (355.000,81.000) {RMSE difference (m)};
+\draw[ink,line width=0.80pt,] (384.000,79.867) -- (509.000,79.867);
+\fill[redwood] (382.600,150.600) rectangle (387.400,155.400);
+\draw[draw=white,fill=sea,line width=0.35pt] (385.000,141.000) circle[radius=2.70pt];
+\node[anchor=west,rotate=0] at (393.000,153.000) {Fixed dual circle};
+\node[anchor=west,rotate=0] at (393.000,141.000) {Selected dual circle};
+\draw[redwood,line width=1.15pt,] (395.094,75.874) -- (395.094,80.259);
+\draw[redwood,line width=0.90pt,] (392.094,75.874) -- (398.094,75.874);
+\draw[redwood,line width=0.90pt,] (392.094,80.259) -- (398.094,80.259);
+\fill[redwood] (392.694,75.639) rectangle (397.494,80.439);
+\draw[sea,line width=1.15pt,] (404.156,77.743) -- (404.156,81.499);
+\draw[sea,line width=0.90pt,] (401.156,77.743) -- (407.156,77.743);
+\draw[sea,line width=0.90pt,] (401.156,81.499) -- (407.156,81.499);
+\draw[draw=white,fill=sea,line width=0.35pt] (404.156,79.643) circle[radius=2.70pt];
+\draw[redwood,line width=1.15pt,] (426.344,60.675) -- (426.344,73.007);
+\draw[redwood,line width=0.90pt,] (423.344,60.675) -- (429.344,60.675);
+\draw[redwood,line width=0.90pt,] (423.344,73.007) -- (429.344,73.007);
+\fill[redwood] (423.944,64.614) rectangle (428.744,69.414);
+\draw[sea,line width=1.15pt,] (435.406,60.675) -- (435.406,73.007);
+\draw[sea,line width=0.90pt,] (432.406,60.675) -- (438.406,60.675);
+\draw[sea,line width=0.90pt,] (432.406,73.007) -- (438.406,73.007);
+\draw[draw=white,fill=sea,line width=0.35pt] (435.406,67.014) circle[radius=2.70pt];
+\draw[redwood,line width=1.15pt,] (457.594,35.738) -- (457.594,59.386);
+\draw[redwood,line width=0.90pt,] (454.594,35.738) -- (460.594,35.738);
+\draw[redwood,line width=0.90pt,] (454.594,59.386) -- (460.594,59.386);
+\fill[redwood] (455.194,45.030) rectangle (459.994,49.830);
+\draw[sea,line width=1.15pt,] (466.656,36.829) -- (466.656,59.471);
+\draw[sea,line width=0.90pt,] (463.656,36.829) -- (469.656,36.829);
+\draw[sea,line width=0.90pt,] (463.656,59.471) -- (469.656,59.471);
+\draw[draw=white,fill=sea,line width=0.35pt] (466.656,48.128) circle[radius=2.70pt];
+\draw[redwood,line width=1.15pt,] (488.844,82.280) -- (488.844,127.437);
+\draw[redwood,line width=0.90pt,] (485.844,82.280) -- (491.844,82.280);
+\draw[redwood,line width=0.90pt,] (485.844,127.437) -- (491.844,127.437);
+\fill[redwood] (486.444,102.028) rectangle (491.244,106.828);
+\draw[sea,line width=1.15pt,] (497.906,57.381) -- (497.906,98.228);
+\draw[sea,line width=0.90pt,] (494.906,57.381) -- (500.906,57.381);
+\draw[sea,line width=0.90pt,] (494.906,98.228) -- (500.906,98.228);
+\draw[draw=white,fill=sea,line width=0.35pt] (497.906,77.407) circle[radius=2.70pt];
+\end{scope}
+\end{tikzpicture}
+\end{document}

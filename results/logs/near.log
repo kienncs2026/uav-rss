@@ -1,0 +1,8 @@
+python -B -u -m experiments.identifiability.near
+{'offset': 1.0, 'minimum': np.float64(77.18702553172444), 'maximum': np.float64(77.18702553173677), 'theory': np.float64(76.76798196196572), 'max_relative_error': np.float64(0.005458572168520304)}
+{'offset': 0.25, 'minimum': np.float64(76.79390856884967), 'maximum': np.float64(76.79390856900694), 'theory': np.float64(76.76798196196572), 'max_relative_error': np.float64(0.0003377268280162493)}
+{'offset': 0.1, 'minimum': np.float64(76.77212787301407), 'maximum': np.float64(76.77212787392862), 'theory': np.float64(76.76798196196572), 'max_relative_error': np.float64(5.40057437612429e-05)}
+{'offset': 0.02, 'minimum': np.float64(76.76814776809493), 'maximum': np.float64(76.76814779342543), 'theory': np.float64(76.76798196196572), 'max_relative_error': np.float64(2.16016437426525e-06)}
+{'offset': 0.01, 'minimum': np.float64(76.76802337025913), 'maximum': np.float64(76.76802349395619), 'theory': np.float64(76.76798196196572), 'max_relative_error': np.float64(5.410066725719531e-07)}
+{'offset': 0.005, 'minimum': np.float64(76.76799221838), 'maximum': np.float64(76.76799257197638), 'theory': np.float64(76.76798196196572), 'max_relative_error': np.float64(1.382087999601822e-07)}
+Exit 0. Elapsed 2.15 s.

@@ -1,0 +1,3 @@
+python -B -u -m scripts.make_figures
+wrote ['Fig2_Radial_Optimality.pdf', 'fig01.tex', 'fig02.tex', 'fig03.tex', 'fig1.pdf', 'fig1.png', 'figS1.pdf', 'figS1.png', 'figS2.pdf', 'figS2.png']
+Exit 0. Elapsed 6.87 s.

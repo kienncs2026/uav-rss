@@ -1,0 +1,24 @@
+python -B -u -m scripts.collect
+fig1a_dual_circle_waypoints.csv: 26 rows
+fig1b_speb_vs_kappa.csv: 114 rows
+table4_known_exponent.csv: 4 rows
+fig1c_tableS1_rmse_differences.csv: 8 rows
+table3_unknown_exponent.csv: 3 rows
+table3_all_cases.csv: 18 rows
+figS1ab_designs_sigma8.csv: 48 rows
+figS1c_dual_minus_perturbed.csv: 3 rows
+figS1_all_comparisons.csv: 54 rows
+tableS2_unknown_exponent_designs.csv: 12 rows
+figS2_rmse_vs_energy.csv: 84 rows
+figS2_twenty_packets.csv: 6 rows
+tableS3_energy_matched_all_levels.csv: 42 rows
+table1_cells_R1.csv: 87 rows
+table1_cells_R2.csv: 43 rows
+table1_cells_R3.csv: 111 rows
+table1_cells_R4.csv: 253 rows
+table1_cells_R5.csv: 207 rows
+table1_cells_R6.csv: 344 rows
+table1_summary.csv: 6 rows
+biexp_cells.csv: 87 rows
+multi_contrasts.csv: 10 rows
+Exit 0. Elapsed 8.30 s.

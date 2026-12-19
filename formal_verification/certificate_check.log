@@ -1,0 +1,5 @@
+(52103573, 45118078, 49083941, 44920274, 41128866)
+'Certificate.certificate_P4' depends on axioms: [propext, Lean.ofReduceBool]
+'Certificate.certificate_decagon' depends on axioms: [propext, Lean.ofReduceBool]
+'Certificate.certificate_free_averaging' depends on axioms: [propext, Lean.ofReduceBool]
+'Certificate.box_160_endpoints' depends on axioms: [propext, Lean.ofReduceBool]

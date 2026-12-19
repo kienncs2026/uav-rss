@@ -1,0 +1,90 @@
+{
+  "repo": "MPACT-Lab/mutual-ant-patt-orientation",
+  "commit": "7fe562cee3fb7560bd91129e4e0c39b0b485710b",
+  "files": [
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_288_loc_1.mat",
+      "bytes": 1415057,
+      "sha256": "e3249f6d728fffe2a504b66df9c55febc3e24e9cf82fe11a6d78df29a9293bce",
+      "git_sha1": "794f5254d6f9d09fccb0438e2db8dea1199ab951"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_288_loc_2.mat",
+      "bytes": 1527552,
+      "sha256": "b10e1d89e77f467749be6cabcd7b659e1b9244d5ed77d8eb29838921d3ff8b3b",
+      "git_sha1": "939b48ec5cb8212c4141a596a2359c1d55f60565"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_288_loc_3.mat",
+      "bytes": 1459336,
+      "sha256": "bcec1173349a91618aa40d1e7db5acbb8cc171b66cf04ff0444a842740decb57",
+      "git_sha1": "d09e0725d98a3dfea6e4222945f55afbef237588"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_300_loc_1.mat",
+      "bytes": 1352491,
+      "sha256": "9493b4f055bf05bfe619546676e86b7f9e67a3a2acb76affa6cc677810437f35",
+      "git_sha1": "3dbe047d0f8455fafebd9c8a1915c51bd46705f6"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_300_loc_2.mat",
+      "bytes": 1375649,
+      "sha256": "bdc64e006fd0734c3530838a4a6055d08eababf31a46209607193f711c3f83a2",
+      "git_sha1": "b56602c00dfc156c751a32debc0c50f19e0c08ac"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_300_loc_3.mat",
+      "bytes": 1392837,
+      "sha256": "496c0141d8efe74310af06e1f3a63f0fc4505af1daccacc1e466cd28c605f292",
+      "git_sha1": "e989ccd5a2803ea4299e099eefade4d5ad69bb65"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_301_loc_1.mat",
+      "bytes": 1133615,
+      "sha256": "a99d1c3cd3750bfb43fc749122bce95fcaf1a1d679211b4d0e8933db3048775e",
+      "git_sha1": "aa2f76096f13c03cab9483dd9011fa95bfb70687"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_301_loc_2.mat",
+      "bytes": 1275363,
+      "sha256": "b14169002225484dbf74a5d60178892b831cea026ce6ac05d42062a00c4484a9",
+      "git_sha1": "3ab860d7216e902dbfff637aa791496856c9582c"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_301_loc_3.mat",
+      "bytes": 1199301,
+      "sha256": "830a2a24f683c4fab565e2f5b1d7c00e0cae0985ed6d8b318a465457193ac7ba",
+      "git_sha1": "2c4d6362d0a39516034ffcc1f50ddc7496f0330e"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_309_loc_2.mat",
+      "bytes": 2107505,
+      "sha256": "2df2e87da9d1dce0b9372ceb42769ce15fe5420c63fa5af3f99929a53bec1014",
+      "git_sha1": "6decf2c4cd77858832c00985a7d04479cc0d2282"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_309_loc_3.mat",
+      "bytes": 1782005,
+      "sha256": "e72ae75c26972b258bdb546a7932adb81b583139a1304c1fcd0af12ecfee9bf4",
+      "git_sha1": "9b38fdeaba3e762bffeee143bf30c44bbe55aff9"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_328_loc_1.mat",
+      "bytes": 1511939,
+      "sha256": "b43a26ebea3e876b9acc9914feaffb25e0ebf7ce558d483e684b522a0793d713",
+      "git_sha1": "5017ebaadd9f2c43a5715abf89af9e9270d91233"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_328_loc_2.mat",
+      "bytes": 1536005,
+      "sha256": "477ab4bc5e6b4ba561ea823dc23b83874e96c71586c63e4fb33543a06534835a",
+      "git_sha1": "cbf25834861f4be6e4ff2e31246cbe13c48e3de9"
+    },
+    {
+      "path": "data_gen/AFAR_dataset/raw_data/results_useful_ori_exp_328_loc_3.mat",
+      "bytes": 1513269,
+      "sha256": "983520dfb4ff49900092f619ed5bec87262001757c8a8484b14accf3721c703d",
+      "git_sha1": "0a67a2f3d7947f179e8f8db2cbfa7b7ec993d43d"
+    }
+  ]
+}

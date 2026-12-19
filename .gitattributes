@@ -1,0 +1,6 @@
+# Git checkouts and source archives must contain the same bytes on every OS.
+* text=auto eol=lf
+*.npz binary
+*.zip binary
+*.pdf binary
+*.png binary
